@@ -64,11 +64,11 @@ def build_demo(engine: CourseSearch) -> gr.Blocks:
         cards = "".join(result_card(match) for match in matches)
         return f'<p class="results-summary" role="status">Showing {len(matches)} of {eligible} eligible courses</p>{cards}'
 
-    with gr.Blocks(title="Multi-Provider Course Search", analytics_enabled=False) as demo:
+    with gr.Blocks(title="Smart Course Finder", analytics_enabled=False) as demo:
         gr.HTML(f"""
         <header class="search-hero">
-          <h1>Multi-Provider Course Search</h1>
-          <p>Search {len(engine.courses):,} course listings across {len(providers)} providers.</p>
+          <h1>Smart Course Finder</h1>
+          <p>Search {len(engine.courses):,} online courses from {len(providers)} providers in plain language.</p>
         </header>
         """)
         with gr.Row(elem_classes="search-workspace"):

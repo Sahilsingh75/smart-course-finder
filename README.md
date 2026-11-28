@@ -1,5 +1,5 @@
 ---
-title: Multi-Provider Course Search
+title: Smart Course Finder
 emoji: 🐨
 colorFrom: green
 colorTo: green
@@ -10,9 +10,9 @@ app_file: app.py
 pinned: false
 ---
 
-# Multi-Provider Course Search
+# Smart Course Finder
 
-Describe what you want to learn and search 4,290 course listings from Analytics Vidhya, Coursera, edX, Great Learning Academy, NPTEL, and Simplilearn SkillUp. Try **I am new to Python and want to analyze data**, then filter by provider, access, level, or rating.
+Search online courses in plain language. The catalogue includes 4,290 listings from Analytics Vidhya, Coursera, edX, Great Learning Academy, NPTEL, and Simplilearn SkillUp. Try **I am new to Python and want to analyze data**, then filter by provider, access, level, or rating.
 
 The app uses [BAAI/bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5), a published English retrieval model. It embeds titles, categories, and available skills or descriptions, and applies BGE's retrieval instruction to the query. An exact FAISS index ranks matches by cosine similarity. Filters determine which matches are eligible for the requested number of results.
 
