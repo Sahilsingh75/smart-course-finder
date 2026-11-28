@@ -14,7 +14,7 @@ from search import (
 
 ROOT = Path(__file__).resolve().parent
 EXAMPLES = [
-    "I'm new to Python and want to analyze data",
+    "I want to find courses on RAG",
     "I want to learn how to recognize and prevent cyber attacks",
     "Help me understand budgeting and financial statements",
 ]
@@ -75,7 +75,7 @@ def build_demo(engine: CourseSearch) -> gr.Blocks:
             with gr.Column(scale=4, min_width=280, elem_classes="search-controls"):
                 query = gr.Textbox(
                     label="What do you want to learn?",
-                    placeholder="I’m new to Python and want to analyze data",
+                    placeholder=EXAMPLES[0],
                     lines=2,
                     max_lines=4,
                 )
